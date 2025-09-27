@@ -1,0 +1,156 @@
+body{
+    background-color: beige;
+}
+
+.mp{
+    height: 50px;
+    width: auto;
+}
+
+.navbarcolor{
+    color: #862747 !important;
+}
+
+.nerko-one-regular {
+  font-family: "Nerko One", cursive;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.outfit{
+    font-family: "Outfit", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: weight;
+    font-style: normal;
+}
+
+.anna{
+    font-size: 50px !important;
+    padding-left: 5px;
+}
+
+.pfp{
+    height: 650px;
+    width: auto;
+}
+
+.nodeco{
+    text-decoration: none;
+}
+
+.margen10{
+    margin-right: 10px;
+}
+
+#footer{
+    padding-top: 20px;
+    padding-bottom: 20px;
+    background-color: #ff9bbc;
+    color: #862747 !important;
+}
+
+#wobtext{
+    background-color: #ff9bbc;
+    color: white;
+    padding-top: 10px;
+    padding-bottom: 12px;
+}
+
+.marquee-section {
+    position: relative;
+    min-height: 22px;
+}
+
+.marquee-section, .marquee-section * {
+    overflow: hidden;
+}
+
+.marquee {
+    white-space: nowrap;
+}
+
+.marquee-div {
+    position: absolute;
+    left: -100%;
+    animation: move linear 12.5s infinite;
+    min-width: 100%;
+}
+
+@keyframes move {
+    from { left: -100%; }
+    to { left: 100%; }
+}
+#yo{
+    padding-top: 110px;
+}
+
+.img{
+    height: 50px;
+    width: auto;
+}
+
+.pt{
+    padding-top: 15px;
+}
+
+.mr{
+    margin-right: 50px;
+}
+
+.pi{
+    height: 300px;
+    width: auto;
+}
+
+.text-center1{
+    text-align: center;
+    align-items: center;
+}
+
+.text-center{
+    text-align: center;
+}
+
+.pb{
+    padding-bottom: 50px;
+}
+
+.uimg{
+    height: 500px;
+    width: auto;
+}
+
+#ui{
+    padding-top: 50px;
+    padding-bottom: 50px;
+}
+
+.rosado{
+    color: #ff558d;
+}
+
+.azul{
+    color: #2f2f4d;
+}
+
+.aimg{
+    height: 300px;
+    width: auto;
+}
+
+#ani{
+    padding-top: 50px;
+    padding-bottom: 50px;
+}
+
+.tt{
+    padding-top: 60px;
+}
+
+#modelado{
+    padding-bottom: 90px;
+}
+
+.tb{
+    padding-bottom: 20px;
+}
